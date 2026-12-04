@@ -1,0 +1,28 @@
+name: Bug
+description: Something behaves differently from its requirement
+title: "[Bug] "
+body:
+  - type: input
+    id: requirement
+    attributes:
+      label: Requirement ID
+      placeholder: FR-XXX-101
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Use sample data only. Do not paste internal documents or data.
+    validations:
+      required: true

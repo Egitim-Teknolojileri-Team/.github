@@ -1,0 +1,41 @@
+name: Backlog item
+description: A piece of work that delivers one or more requirements
+title: "[Item] "
+body:
+  - type: input
+    id: requirement
+    attributes:
+      label: Requirement IDs
+      description: The requirement IDs this item delivers
+      placeholder: FR-XXX-101, FR-XXX-102
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome
+      description: What is true when this item is done
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance check
+      description: How the Product Owner will check it
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - High
+        - Medium
+        - Low
+    validations:
+      required: true
+  - type: input
+    id: estimate
+    attributes:
+      label: Estimate in points
+      placeholder: "3"

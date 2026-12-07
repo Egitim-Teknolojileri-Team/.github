@@ -1,12 +1,8 @@
 name: Bug
-description: Something behaves differently from its requirement
+description: Something does not work as expected
 title: "[Bug] "
+labels: ["bug", "triage"]
 body:
-  - type: input
-    id: requirement
-    attributes:
-      label: Requirement ID
-      placeholder: FR-XXX-101
   - type: textarea
     id: expected
     attributes:
@@ -26,3 +22,41 @@ body:
       description: Use sample data only. Do not paste internal documents or data.
     validations:
       required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - Blocker - it cannot run at all
+        - Wrong result - it runs but the output is incorrect
+        - Minor - cosmetic, or a workaround exists
+    validations:
+      required: true
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often does it happen?
+      options:
+        - Every time
+        - Sometimes
+        - Once
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Commit, release, model or prompt version, whichever applies
+      placeholder: commit abc123, prompt v7
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or error output
+      description: Remove any internal host names, addresses or credentials first.
+      render: shell
+  - type: input
+    id: related
+    attributes:
+      label: Related requirement or issue
+      description: Optional. Fill in only if this bug is tied to one.
+      placeholder: "FR-XXX-101 or #42"

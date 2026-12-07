@@ -2,9 +2,11 @@
 
 <!-- One or two sentences. -->
 
-## Requirement
+## Related issue
 
-<!-- Requirement ID(s) this delivers, for example FR-XXX-101, or "spike". -->
+<!-- "Closes #42" closes the issue when this is merged. Use "Refs #42" if it should stay open. -->
+
+Closes #
 
 ## How it was checked
 
@@ -16,8 +18,8 @@
 - [ ] Tests for the new behaviour exist and `cargo test` passes
 - [ ] Works with outbound network traffic blocked
 - [ ] Any new crate is vendored and passes `cargo deny check`
-- [ ] The acceptance check in the specification passes on sample data
-- [ ] The specification is updated where behaviour differs from it
+- [ ] The acceptance check in the linked issue passes on sample data
+- [ ] Documentation is updated where behaviour changed
 - [ ] Public items have rustdoc; tools have a description and schemas
 - [ ] No internal documents, data, credentials or network details are included
 - [ ] Reviewed and approved by another team member

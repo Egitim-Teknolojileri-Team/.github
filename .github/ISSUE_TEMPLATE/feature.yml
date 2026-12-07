@@ -1,13 +1,13 @@
-name: Backlog item
-description: A piece of work that delivers one or more requirements
-title: "[Item] "
+name: Feature
+description: A new capability, or a change to an existing one
+title: "[Feature] "
+labels: ["feature", "triage"]
 body:
-  - type: input
-    id: requirement
+  - type: textarea
+    id: problem
     attributes:
-      label: Requirement IDs
-      description: The requirement IDs this item delivers
-      placeholder: FR-XXX-101, FR-XXX-102
+      label: Problem
+      description: Who needs this, and what can they not do today?
     validations:
       required: true
   - type: textarea
@@ -21,7 +21,7 @@ body:
     id: acceptance
     attributes:
       label: Acceptance check
-      description: How the Product Owner will check it
+      description: How we will check that it is done
     validations:
       required: true
   - type: dropdown
@@ -35,7 +35,8 @@ body:
     validations:
       required: true
   - type: input
-    id: estimate
+    id: requirement
     attributes:
-      label: Estimate in points
-      placeholder: "3"
+      label: Related requirement IDs
+      description: Optional. Fill in only if this item delivers a written requirement.
+      placeholder: FR-XXX-101, FR-XXX-102
